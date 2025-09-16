@@ -1,0 +1,82 @@
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Registration_Form.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Admin.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Customer.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Login.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Staff.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Change_Password.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Update_Info.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_menu.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Add_item_staff.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Edit_price_staff.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_Password_change.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_Update_info.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_view_menu.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_View_my_order.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_Current_order.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_order_history.resources
+E:\1st C# code\ABC\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_order_history.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Add_item_staff.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Admin.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Change_Password.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Customer.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_order_history.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_Password_change.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_Update_info.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_view_menu.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_View_my_order.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Edit_price_staff.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Login.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Registration_Form.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Staff.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Update_Info.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_menu.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_Current_order.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_order_history.resources
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+E:\1st C# code\ABC\Cafe Management System Update 3\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe.config
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Add_item_staff.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Change_Password.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Customer.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_order_history.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_Password_change.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_Update_info.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_view_menu.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Cus_View_my_order.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Edit_price_staff.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Login.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Registration_Form.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Staff.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Update_Info.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_menu.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_Current_order.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.View_order_history.resources
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\bin\Debug\AdminPanel.exe
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\bin\Debug\AdminPanel.pdb
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\bin\Debug\AdminPanel.exe.config
+C:\Users\Hp\Downloads\Final\Final\Cafe Management System\WindowsFormsApp2\obj\Debug\WindowsF.EA766B00.Up2Date
